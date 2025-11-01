@@ -1,0 +1,6 @@
+
+{
+  "name": "Assistant Inter-Enchères IA",
+  "description": "Une application intelligente pour analyser la rentabilité des lots d'enchères, générer et éditer des images d'objets, et discuter avec une IA experte, en utilisant la puissance de l'API Gemini.",
+  "requestFramePermissions": []
+}
